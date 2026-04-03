@@ -13,7 +13,7 @@
     "taking",
     "app"
   ],
-  "author": "Akhilesh",
+  "author": "Aniket Thakur",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
