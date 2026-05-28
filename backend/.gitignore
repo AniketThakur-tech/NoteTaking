@@ -1,3 +1,6 @@
 .env
 
 node_modules
+
+frontend/node_moduls
+backend/node_moduls
